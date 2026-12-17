@@ -111,7 +111,7 @@ button,input,select,textarea{font:inherit;font-size:max(16px,1em);color:inherit}
 <nav id="side" aria-label="Contents"></nav>
 <main id="main" tabindex="-1"><p class="mut">Loading lessons.</p></main>
 </div>
-<footer class="foot" id="foot">Science4U Grade 8· Designed by Rajat · <a href="#credits">Image credits</a></footer>
+<footer class="foot" id="foot">Science4U · Designed by Rajat · <a href="#credits">Image credits</a></footer>
 <nav class="bot" aria-label="Main">
 <button data-go="home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</button>
 <button id="bBotContents"><svg viewBox="0 0 24 24"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>Units</button>
@@ -402,15 +402,15 @@ ol.l.cards>li::before{content:counter(c);position:absolute;left:10px;top:9px;wid
 .cprog.sm{margin:10px 0 0}
 .btn.lg{min-height:50px;padding:.6em 1.5em;font-size:1.05rem}
 .home h2{margin-top:0}
-.chero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:center;background:linear-gradient(135deg,var(--pri-soft),var(--surf));border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,40px);margin-bottom:30px}
-.chero h1{margin-bottom:.3em}
+.chero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;align-items:center;background:linear-gradient(135deg,var(--pri-soft),var(--surf));border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.6vw,26px);margin-bottom:22px}
+.chero h1{margin:0 0 .25em;font-size:clamp(1.45rem,2.4vw,1.95rem)}.chero .lead{font-size:1rem;margin:0 0 12px;line-height:1.5}.crow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.crow .cprog{flex:1 1 220px;margin:0}
 .cstats{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;padding:0;margin:14px 0 4px;color:var(--mut);font-size:.95rem}.cstats b{font-size:1.3rem;color:var(--ink);margin-right:.2em}
 .resume-t{display:block;margin-top:8px;color:var(--mut);font-size:.9rem}
-.chero-art{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chero-art{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .chero-art span,.mthumb,.mhead-art{background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;overflow:hidden}
-.chero-art span{aspect-ratio:1;padding:10px}
+.chero-art span{height:78px;padding:0;background:var(--surf2)}.chero-art span img{width:100%!important;height:100%!important;max-height:none;object-fit:cover}
 .chero-art img,.mthumb img,.mhead-art img{max-width:100%!important;max-height:100%;object-fit:contain;cursor:default}
-@media(max-width:760px){.chero{grid-template-columns:1fr}.chero-art{grid-template-columns:repeat(4,1fr);order:-1}.chero-art span{padding:6px}}
+@media(max-width:760px){.chero{grid-template-columns:1fr;gap:14px}.chero-art{grid-template-columns:repeat(4,1fr);order:-1;gap:6px}.chero-art span{height:52px}}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
 @media(max-width:1150px){.cgrid{grid-template-columns:1fr}}
 .mlist{list-style:none;padding:0;margin:0;display:grid;gap:14px}
@@ -1675,9 +1675,8 @@ const App = {
     main.innerHTML = `<div class="home">
       <section class="chero" aria-labelledby="ch1"><div class="chero-t">
         <h1 id="ch1">Grade 8 Science and Technology</h1>
-        <p class="lead">Eleven units on how scientists work, digital technology, living things, forces, energy, electricity, matter, everyday materials and the universe, based on the CDC Nepal curriculum. Use it alongside your lessons and practicals: to read ahead, revise and check what you know.</p>
-        <div class="cprog">${this.bar(all.length ? done / all.length : 0, 'Your progress')}<span>${done} of ${all.length} items completed</span></div>
-        ${next ? `<a class="btn pri lg" href="#${next.id}">${last ? 'Resume' : 'Start with Unit 1'}<span class="vh">: ${H.esc(next.title)}</span></a>${last ? `<span class="resume-t">${H.esc(next.title)}</span>` : ''}` : ''}
+        <p class="lead">Eleven units based on the CDC Nepal curriculum, from how scientists work and ICT to living things, forces, energy, matter and the universe. Use it alongside your lessons and practicals to read ahead, revise and check what you know.</p>
+        <div class="crow">${next ? `<a class="btn pri" href="#${next.id}">${last ? 'Resume' : 'Start with Unit 1'}<span class="vh">: ${H.esc(next.title)}</span></a>` : ''}<div class="cprog">${this.bar(all.length ? done / all.length : 0, 'Your progress')}<span>${done} of ${all.length} items completed${last && next ? ` · next: ${H.esc(next.title)}` : ''}</span></div></div>
       </div><div class="chero-art" aria-hidden="true">${H.MOSAIC.map(k => `<span>${H.figImg(k, 200).replace(' data-lb tabindex="0"', '').replace(/alt="[^"]*"/, 'alt=""')}</span>`).join('')}</div></section>
       <div class="cgrid"><section aria-labelledby="mh"><h2 id="mh">Units</h2><ol class="mlist">${CURRICULUM.map(cu => this.modCard(cu)).join('')}</ol></section>
       <aside class="cside" aria-label="Study tools and help">
