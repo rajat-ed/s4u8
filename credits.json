@@ -1,0 +1,93 @@
+{
+ "biogas-plant": {
+  "file": "photos/web/biogas-plant.jpg",
+  "w": 1280,
+  "h": 774,
+  "title": "File:Biogas-Juende-Niedersachsen-20120708-14.jpg",
+  "author": "Paul Gipe",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Biogas-Juende-Niedersachsen-20120708-14.jpg",
+  "alt": "A small biogas plant beside a rural house, with a dome and a pipe carrying gas to the kitchen",
+  "label": "A household biogas plant",
+  "hash": "b9eeab201817"
+ },
+ "hydropower-nepal": {
+  "file": "photos/web/hydropower-nepal.jpg",
+  "w": 1280,
+  "h": 960,
+  "title": "File:An empty basin of a powerplant - panoramio.jpg",
+  "author": "Nirmal Raj Joshi",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:An_empty_basin_of_a_powerplant_-_panoramio.jpg",
+  "alt": "A concrete hydropower dam holding back a river in the hills of Nepal",
+  "label": "A hydropower dam in Nepal",
+  "hash": "0a6405420475"
+ },
+ "wheelbarrow": {
+  "file": "photos/web/wheelbarrow.jpg",
+  "w": 1280,
+  "h": 851,
+  "title": "File:A construction worker loads a wheelbarrow in preparation for road repairs in the Dhi Qar Province, Iraq, on July 3, 2005. The U.S. Army Corps of Engineers provides quality assurance - DPLA - 6d78c0c288ab18f254ef595e659c1778.jpeg",
+  "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:A_construction_worker_loads_a_wheelbarrow_in_preparation_for_road_repairs_in_the_Dhi_Qar_Province,_Iraq,_on_July_3,_2005._The_U.S._Army_Corps_of_Engineers_provides_quality_assurance_-_DPLA_-_6d78c0c288ab18f254ef595e659c1778.jpeg",
+  "alt": "A worker pushing a loaded wheelbarrow: the wheel is the fulcrum, the load sits in the middle and the effort is at the handles",
+  "label": "A wheelbarrow",
+  "hash": "39a9e89cf79b"
+ },
+ "distribution-board": {
+  "file": "photos/web/distribution-board.jpg",
+  "w": 1280,
+  "h": 960,
+  "title": "File:050 MNACTEC (Terrassa), quadre de distribució elèctrica del vapor Aymerich, Amat i Jover.jpg",
+  "author": "Enric",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:050_MNACTEC_(Terrassa),_quadre_de_distribuci%C3%B3_el%C3%A8ctrica_del_vapor_Aymerich,_Amat_i_Jover.jpg",
+  "alt": "A household distribution board with a row of miniature circuit breakers (MCBs)",
+  "label": "A distribution board with MCBs",
+  "hash": "81510192f5a8"
+ },
+ "karuwa": {
+  "file": "photos/web/karuwa.jpg",
+  "w": 1212,
+  "h": 1883,
+  "title": "File:Brass karua.jpg",
+  "author": "Nirmaljoshi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brass_karua.jpg",
+  "alt": "A shiny brass karuwa, a traditional Nepali water jug with a spout",
+  "label": "A brass karuwa",
+  "hash": "eacde1ed8104"
+ },
+ "spiny-babbler": {
+  "file": "photos/web/spiny-babbler.jpg",
+  "w": 1280,
+  "h": 853,
+  "title": "File:DSC9815 Spiny Babbler.jpg",
+  "author": "Gurung pratap",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DSC9815_Spiny_Babbler.jpg",
+  "alt": "A spiny babbler, the only bird found nowhere in the world except Nepal, perched in a shrub",
+  "label": "Spiny babbler",
+  "hash": "623e679be4a8"
+ },
+ "gundruk": {
+  "file": "photos/web/gundruk.jpg",
+  "w": 1280,
+  "h": 960,
+  "title": "File:Gundruk (Pickled Leafy Vegetables).jpg",
+  "author": "Gaurav_Dhwaj_Khadka",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gundruk_(Pickled_Leafy_Vegetables).jpg",
+  "alt": "Fermented leafy greens (gundruk) spread out to dry in the sun",
+  "label": "Gundruk drying",
+  "hash": "c82954e16715"
+ }
+}
