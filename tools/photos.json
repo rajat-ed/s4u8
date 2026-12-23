@@ -1,0 +1,229 @@
+{
+ "about": "Real photos for Science4U, fetched from Wikimedia Commons by tools/fetch_photos.py (GitHub Action). Each slot: key, label, alt, place [lesson id, words from the block the photo goes after], how to find it (pin = exact Commons file names, cats = categories, q = searches), words (one must appear in the title, description or categories of a search result), avoid (words that reject a result), fb (an existing picture to show until a photo is saved, or null). Edit a slot and push: only changed slots are fetched again.",
+ "slots": [
+  {
+   "key": "etiolated-seedlings",
+   "label": "Seedlings grown in light and in the dark",
+   "alt": "Seedlings grown in the dark are tall, thin and pale yellow next to short green seedlings grown in light",
+   "place": [
+    "u1-l4",
+    "etiolation"
+   ],
+   "cats": [
+    "Etiolation"
+   ],
+   "q": [
+    "etiolated seedlings light dark",
+    "etiolation seedlings"
+   ],
+   "words": [
+    "etiolat",
+    "seedling"
+   ],
+   "avoid": [
+    "diagram"
+   ],
+   "fb": null
+  },
+  {
+   "key": "biogas-plant",
+   "label": "A household biogas plant",
+   "alt": "A small biogas plant beside a rural house, with a dome and a pipe carrying gas to the kitchen",
+   "place": [
+    "u4-l4",
+    "use renewable energy such as hydropower, solar and biogas"
+   ],
+   "cats": [
+    "Biogas in Nepal",
+    "Biogas digesters"
+   ],
+   "q": [
+    "biogas plant Nepal",
+    "household biogas digester"
+   ],
+   "words": [
+    "biogas"
+   ],
+   "avoid": [
+    "diagram",
+    "drawing",
+    "scheme"
+   ],
+   "fb": null
+  },
+  {
+   "key": "hydropower-nepal",
+   "label": "A hydropower dam in Nepal",
+   "alt": "A concrete hydropower dam holding back a river in the hills of Nepal",
+   "place": [
+    "u4-l5",
+    "almost all of Nepal’s electricity comes from hydropower"
+   ],
+   "cats": [
+    "Hydroelectric power stations in Nepal",
+    "Kulekhani Reservoir"
+   ],
+   "q": [
+    "hydropower dam Nepal",
+    "Kulekhani dam"
+   ],
+   "words": [
+    "hydro",
+    "dam",
+    "kulekhani"
+   ],
+   "avoid": [
+    "map",
+    "diagram"
+   ],
+   "fb": null
+  },
+  {
+   "key": "wheelbarrow",
+   "label": "A wheelbarrow",
+   "alt": "A worker pushing a loaded wheelbarrow: the wheel is the fulcrum, the load sits in the middle and the effort is at the handles",
+   "place": [
+    "u6-l5",
+    "Second-class levers always have MA greater than 1"
+   ],
+   "cats": [
+    "Wheelbarrows in use"
+   ],
+   "q": [
+    "wheelbarrow worker load"
+   ],
+   "words": [
+    "wheelbarrow"
+   ],
+   "avoid": [
+    "drawing",
+    "diagram",
+    "toy"
+   ],
+   "fb": null
+  },
+  {
+   "key": "distribution-board",
+   "label": "A distribution board with MCBs",
+   "alt": "A household distribution board with a row of miniature circuit breakers (MCBs)",
+   "place": [
+    "u8-l4",
+    "Each room or group of appliances is a separate circuit"
+   ],
+   "cats": [
+    "Miniature circuit breakers",
+    "Distribution boards"
+   ],
+   "q": [
+    "miniature circuit breaker distribution board"
+   ],
+   "words": [
+    "circuit breaker",
+    "mcb",
+    "distribution board",
+    "consumer unit"
+   ],
+   "avoid": [
+    "diagram",
+    "drawing",
+    "symbol"
+   ],
+   "fb": null
+  },
+  {
+   "key": "karuwa",
+   "label": "A brass karuwa",
+   "alt": "A shiny brass karuwa, a traditional Nepali water jug with a spout",
+   "place": [
+    "u10-l6",
+    "Karuwa, lamps (diyo)"
+   ],
+   "cats": [
+    "Karuwa"
+   ],
+   "q": [
+    "karuwa brass water jug Nepal",
+    "brass water vessel Nepal"
+   ],
+   "words": [
+    "karuwa",
+    "brass"
+   ],
+   "avoid": [
+    "drawing"
+   ],
+   "fb": null
+  },
+  {
+   "key": "spiny-babbler",
+   "label": "Spiny babbler",
+   "alt": "A spiny babbler, the only bird found nowhere in the world except Nepal, perched in a shrub",
+   "place": [
+    "u4-l2",
+    "spiny babbler"
+   ],
+   "cats": [
+    "Turdoides nipalensis"
+   ],
+   "q": [
+    "spiny babbler Turdoides nipalensis"
+   ],
+   "words": [
+    "spiny babbler",
+    "nipalensis"
+   ],
+   "avoid": [
+    "drawing",
+    "illustration",
+    "jungle babbler"
+   ],
+   "fb": null
+  },
+  {
+   "key": "gundruk",
+   "label": "Gundruk drying",
+   "alt": "Fermented leafy greens (gundruk) spread out to dry in the sun",
+   "place": [
+    "u3-l8",
+    "Gundruk, sukuti"
+   ],
+   "cats": [
+    "Gundruk"
+   ],
+   "q": [
+    "gundruk Nepal drying"
+   ],
+   "words": [
+    "gundruk"
+   ],
+   "avoid": [
+    "drawing"
+   ],
+   "fb": null
+  },
+  {
+   "key": "census-nepal",
+   "label": "Census enumerator in Nepal",
+   "alt": "A census enumerator asking a household questions and recording the answers",
+   "place": [
+    "u1-l5",
+    "A **survey** collects the same information"
+   ],
+   "cats": [
+    "2021 Nepal census"
+   ],
+   "q": [
+    "Nepal census enumerator household"
+   ],
+   "words": [
+    "census"
+   ],
+   "avoid": [
+    "map",
+    "chart",
+    "logo"
+   ],
+   "fb": null
+  }
+ ]
+}
